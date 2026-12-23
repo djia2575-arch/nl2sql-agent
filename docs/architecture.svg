@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" font-family="sans-serif">
+  <rect width="920" height="220" fill="#ffffff"/>
+  <g font-size="14" fill="#1a1a1a" text-anchor="middle">
+    <rect x="10" y="80" width="120" height="56" rx="8" fill="#1a1a1a"/>
+    <text x="70" y="105" fill="#fff">自然语言提问</text><text x="70" y="125" fill="#bbb" font-size="11">Web / SSE</text>
+    <rect x="165" y="80" width="130" height="56" rx="8" fill="#f4f4f4" stroke="#1a1a1a"/>
+    <text x="230" y="105">RAG 召回</text><text x="230" y="125" fill="#777" font-size="11">向量检索 + Rerank</text>
+    <rect x="330" y="80" width="130" height="56" rx="8" fill="#f4f4f4" stroke="#1a1a1a"/>
+    <text x="395" y="105">Schema 裁剪</text><text x="395" y="125" fill="#777" font-size="11">只注入相关表</text>
+    <rect x="495" y="80" width="130" height="56" rx="8" fill="#f4f4f4" stroke="#1a1a1a"/>
+    <text x="560" y="105">SQL 生成</text><text x="560" y="125" fill="#777" font-size="11">LangChain4j 结构化输出</text>
+    <rect x="660" y="80" width="110" height="56" rx="8" fill="#1a1a1a"/>
+    <text x="715" y="105" fill="#fff">安全护栏</text><text x="715" y="125" fill="#bbb" font-size="11">只读/白名单/LIMIT</text>
+    <rect x="800" y="80" width="110" height="56" rx="8" fill="#f4f4f4" stroke="#1a1a1a"/>
+    <text x="855" y="105">多数据源执行</text><text x="855" y="125" fill="#777" font-size="11">租户路由防串库</text>
+    <g stroke="#1a1a1a" stroke-width="1.6">
+      <line x1="130" y1="108" x2="163" y2="108"/><line x1="295" y1="108" x2="328" y2="108"/>
+      <line x1="460" y1="108" x2="493" y2="108"/><line x1="625" y1="108" x2="658" y2="108"/>
+      <line x1="770" y1="108" x2="798" y2="108"/>
+    </g>
+    <text x="460" y="40" font-size="17" font-weight="bold">NL2SQL 五阶段流水线</text>
+    <text x="460" y="185" fill="#777" font-size="12">报错回喂反思重试 · SSE 分阶段推送 · 耗时与 Token 统计 · 无 Key 时规则生成器降级</text>
+  </g>
+</svg>

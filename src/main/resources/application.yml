@@ -1,0 +1,18 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: nl2sql-agent
+nl2sql:
+  llm:
+    # 不填 API Key 时自动降级为规则生成器，离线可演示
+    api-key: ${LLM_API_KEY:}
+    base-url: ${LLM_BASE_URL:https://api.openai.com/v1}
+    model: ${LLM_MODEL:gpt-4o-mini}
+  pipeline:
+    recall-top-k: 6
+    max-retry: 1
+    default-limit: 100
+logging:
+  level:
+    com.dong.nl2sql: INFO
